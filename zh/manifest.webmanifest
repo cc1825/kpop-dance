@@ -1,0 +1,19 @@
+{
+  "name": "K-POP 舞蹈练习 — K-POP Dance Studio",
+  "short_name": "K-POP 舞蹈",
+  "description": "在 Bilibili 挑选 K-POP 翻跳、镜面扒舞和基础跟练，打开摄像头 2 分屏同步录制、跟着练的免费舞蹈练习网页应用。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080a12",
+  "theme_color": "#080a12",
+  "categories": ["entertainment", "health", "fitness", "lifestyle"],
+  "icons": [
+    { "src": "../icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "../icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "../icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
